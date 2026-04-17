@@ -1,264 +1,488 @@
-[index.html](https://github.com/user-attachments/files/26825826/index.html)
+[index1.html](https://github.com/user-attachments/files/26826621/index1.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roobees.com | Silent Epidemic: Diseases We Ignore | Health Awareness Hub</title>
-  <meta name="description" content="Health awareness for ignored diseases: mental health, chronic fatigue, PCOS, Lyme, long COVID, autoimmune disorders. Global resources & support.">
-  <meta name="keywords" content="invisible illness, chronic fatigue, fibromyalgia, PCOS, long COVID, lyme disease, autoimmune, health awareness">
-  <meta name="author" content="Roobees.com">
-  <!-- Google Analytics (optional but kept functional) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CMGMTTKG0W"></script>
-  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-CMGMTTKG0W');</script>
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box;}
-    body{background:#FDF6F0; font-family:'Inter',sans-serif; color:#2D2A24; line-height:1.5;}
-    .container{max-width:1280px;margin:0 auto;padding:2rem 1.5rem;}
-    
-    /* Navigation Bar */
-    .navbar {
-      background: #2C3E2F;
-      padding: 1rem 2rem;
-      border-radius: 60px;
-      margin-bottom: 2rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    }
-    .logo a {
-      color: #F5CBA7;
-      font-size: 1.8rem;
-      font-weight: 800;
-      text-decoration: none;
-      letter-spacing: -0.5px;
-    }
-    .logo span {
-      color: #FFE0A3;
-      font-weight: 400;
-    }
-    .nav-links {
-      display: flex;
-      gap: 1.8rem;
-      flex-wrap: wrap;
-    }
-    .nav-links a {
-      color: #F8F3E6;
-      text-decoration: none;
-      font-weight: 500;
-      transition: 0.2s;
-      font-size: 1rem;
-    }
-    .nav-links a:hover {
-      color: #F5CBA7;
-      transform: translateY(-2px);
-    }
-    .nav-links .active {
-      color: #F5CBA7;
-      border-bottom: 2px solid #F5CBA7;
-    }
-    @media (max-width: 700px) {
-      .navbar { flex-direction: column; gap: 1rem; text-align: center; border-radius: 2rem; }
-      .nav-links { justify-content: center; gap: 1.2rem; }
-    }
-    
-    h1{font-size:2.5rem;color:#C0392B;margin-bottom:1rem;font-weight:800;}
-    h2{font-size:2rem;margin:2rem 0 1rem;border-left:6px solid #E67E22;padding-left:1rem;color:#8B3A2A;}
-    h3{font-size:1.5rem;margin:1rem 0 0.5rem;color:#A0522D;}
-    .subhead{font-size:1.2rem;color:#7A5A4A;margin-bottom:2rem;border-bottom:2px solid #F0E2D0;padding-bottom:1rem;}
-    .alert-banner{background:#FFE8E6;border-left:6px solid #E63946;padding:1.5rem;border-radius:1.5rem;margin:1.5rem 0;}
-    .alert-banner strong{color:#C0392B;font-size:1.2rem;}
-    .card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2rem;margin:2rem 0;}
-    .company-card{background:#FFFCF7;border-radius:2rem;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,0.05);transition:all 0.3s ease;border:1px solid #F0E0CE;}
-    .company-card:hover{transform:translateY(-5px);box-shadow:0 18px 30px rgba(0,0,0,0.1);}
-    .card-img{width:100%;height:210px;object-fit:cover;}
-    .card-content{padding:1.5rem;}
-    .company-name{font-size:1.6rem;font-weight:700;color:#C0392B;}
-    .city{display:inline-block;background:#F1E7DC;padding:0.2rem 0.8rem;border-radius:30px;font-size:0.8rem;margin-bottom:1rem;color:#7C563B;}
-    .desc{color:#4A3A2F;margin:1rem 0;}
-    .symptom-box{background:#FFF2E9;padding:0.8rem;border-radius:1rem;margin-top:0.8rem;border-left:3px solid #E67E22;font-size:0.85rem;}
-    .faq-section{background:#F6EFE4;border-radius:2rem;padding:2rem;margin:3rem 0;}
-    .faq-question{font-weight:700;color:#C0392B;margin-bottom:0.4rem;}
-    .footer{text-align:center;margin-top:3rem;padding:2rem;border-top:1px solid #E6D5C2;}
-    .disease-tag{display:inline-block;background:#E67E22;color:white;padding:0.2rem 0.8rem;border-radius:30px;font-size:0.7rem;margin-right:0.5rem;margin-bottom:0.5rem;}
-    .btn-top{background:#EADBCB;padding:0.5rem 1.2rem;border-radius:40px;text-decoration:none;color:#7B4A2A;font-weight:600;display:inline-block;transition:0.2s;}
-    .btn-top:hover{background:#D9B48B;color:#2F241B;}
-    @media (max-width:700px){h1{font-size:1.8rem;}}
-  </style>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SEO Sathi | YouTube Optimization Tool</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #FDF8EC;
+            color: #2C2A24;
+            overflow-y: auto;
+            height: auto;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1300px;
+            margin: auto;
+            padding: 1rem;
+        }
+        .navbar {
+            background: #E8D9C5;
+            border-radius: 50px;
+            padding: 0.8rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+            border: 1px solid #D4A373;
+        }
+        .logo h2 {
+            color: #B95C1E;
+        }
+        .nav-links button {
+            background: #F4EADB;
+            border: none;
+            padding: 8px 18px;
+            margin: 0 5px;
+            border-radius: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #A7581C;
+        }
+        .nav-links button.active {
+            background: #E67E22;
+            color: white;
+        }
+        .page {
+            display: none;
+        }
+        .page.active-page {
+            display: block;
+        }
+        .card {
+            background: #FFFCF5;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #F0DDB6;
+        }
+        .input-group {
+            margin-bottom: 1rem;
+        }
+        label {
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #EEDDB0;
+            border-radius: 1rem;
+            background: #FEF9EF;
+        }
+        button.primary {
+            background: #E67E22;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 2rem;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        button.secondary {
+            background: #D9C5A7;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 2rem;
+            cursor: pointer;
+        }
+        .output-box {
+            background: #F9F1E2;
+            border-radius: 1rem;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #E67E22;
+        }
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .copy-btn {
+            background: none;
+            border: none;
+            color: #E67E22;
+            cursor: pointer;
+        }
+        .score-bar {
+            background: #EEDDB0;
+            border-radius: 20px;
+            height: 12px;
+            width: 100%;
+            margin: 10px 0;
+        }
+        .score-fill {
+            width: 0%;
+            height: 12px;
+            background: linear-gradient(90deg, #F39C12, #E67E22);
+            border-radius: 20px;
+        }
+        .viral-chip {
+            background: #F5E6D3;
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 30px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        @media (max-width: 800px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .navbar { flex-direction: column; gap: 10px; }
+        }
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #2C2A24;
+            color: #F9E0B0;
+            padding: 8px 20px;
+            border-radius: 30px;
+            z-index: 999;
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 0.8rem;
+            color: #A77444;
+        }
+    </style>
 </head>
 <body>
 <div class="container">
-  <!-- Navigation Bar - No iCreativez link, pure Roobees.com branding -->
-  <nav class="navbar">
-    <div class="logo"><a href="#">Roobees<span>.com</span></a></div>
-    <div class="nav-links">
-      <a href="#" class="active">🏠 Home</a>
-      <a href="#">📢 Awareness</a>
-      <a href="#">🩺 Resources</a>
-      <a href="#">📞 Helpline</a>
-      <a href="#">📚 Blog</a>
-      <a href="#">🤝 Support</a>
+    <div class="navbar">
+        <div class="logo"><h2><i class="fas fa-chart-line"></i> SEO Sathi 🇵🇰</h2></div>
+        <div class="nav-links">
+            <button data-page="home">🏠 Home</button>
+            <button data-page="generator">✨ Generator</button>
+            <button data-page="analytics">📊 Analytics</button>
+            <button data-page="tips">💡 Pro Tips</button>
+        </div>
     </div>
-  </nav>
 
-  <!-- Hero Heading with Roobees.com identity -->
-  <div style="text-align:center; margin-bottom:1rem;">
-    <span style="background:#2C3E2F; color:#FFE0A3; padding:0.2rem 1rem; border-radius:40px; font-size:0.8rem; letter-spacing:1px;">roobees.com • health first</span>
-  </div>
-  <h1>⚠️ Silent Suffering: 7 Diseases We Ignore</h1>
-  <div class="subhead">Mental health, chronic fatigue, PCOS, autoimmune disorders, long COVID, Lyme disease, fibromyalgia — awareness saves lives. Know the signs. Break the silence.</div>
-  
-  <div class="alert-banner">
-    <strong>📢 70% of people ignore early symptoms of these diseases</strong><br>
-    They are often misdiagnosed, dismissed as "all in your head," or left untreated for years. This page is dedicated to raising awareness about invisible illnesses that millions suffer from silently. Recognition = first step toward healing.
-  </div>
-  
-  <h2>🌍 Top Global Organizations Fighting Ignored Diseases</h2>
-  <p>These leading international health organizations specialize in research, patient support, and awareness campaigns for conditions that mainstream medicine often overlooks. From mental health advocacy to autoimmune disease research, they are changing lives.</p>
-  
-  <div class="card-grid">
-    <!-- 1: Mental Health America -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop" alt="Person with anxiety support group">
-      <div class="card-content">
-        <div class="company-name">Mental Health America</div>
-        <div class="city">🌎 Global (HQ: USA)</div>
-        <div class="desc">Leading voice for mental health conditions often ignored: high-functioning depression, anxiety disorders, bipolar II, and PTSD. Provides free screening tools, peer support, and workplace advocacy. Over 1 million people helped annually.</div>
-        <div class="symptom-box">⚠️ Red flags: Persistent sadness, loss of interest, sleep changes, irritability, fatigue. Not just "stress" — it's treatable.</div>
-      </div>
+    <!-- Page 1: Home -->
+    <div id="homePage" class="page">
+        <div class="card">
+            <h2><i class="fas fa-truck"></i> Welcome to SEO Sathi!</h2>
+            <p>Rank your YouTube videos like a pro. Auto hashtags, SEO score, viral titles & much more.</p>
+            <button class="primary" onclick="switchPage('generator')">Generate Now</button>
+        </div>
+        <div class="card">
+            <h3>Features</h3>
+            <ul style="margin-left: 1.5rem;">
+                <li>SEO optimized title & description</li>
+                <li>Duplicate-free tags & hashtags</li>
+                <li>Live YouTube preview</li>
+                <li>SEO score from 0 to 100</li>
+            </ul>
+        </div>
     </div>
-    <!-- 2: Solve ME/CFS Initiative -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop" alt="Woman tired with fatigue">
-      <div class="card-content">
-        <div class="company-name">Solve ME/CFS Initiative</div>
-        <div class="city">🌎 Global Research</div>
-        <div class="desc">Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) affects 17-24 million people worldwide, yet 90% remain undiagnosed. This organization funds research, educates doctors, and advocates for patients dismissed as "lazy."</div>
-        <div class="symptom-box">⚠️ Key signs: Severe fatigue lasting 6+ months, post-exertional malaise, unrefreshing sleep, brain fog. Not fixed by rest.</div>
-      </div>
+
+    <!-- Page 2: Generator (main tool) -->
+    <div id="generatorPage" class="page">
+        <div class="card">
+            <h3>📝 Video Details</h3>
+            <div class="input-group">
+                <label><i class="fas fa-heading"></i> Video Title</label>
+                <input type="text" id="title" value="Desi Street Food Tour">
+                <div id="titleWarning" style="font-size:12px; color:#d97706;"></div>
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-align-left"></i> Description</label>
+                <textarea id="desc" rows="3">In this video we are exploring famous street food of Lahore. Tasty taste and desi vibes.</textarea>
+                <div id="descWarning" style="font-size:12px; color:#d97706;"></div>
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-tags"></i> Keywords (comma separated)</label>
+                <input type="text" id="keywords" value="street food, lahore, desi food, pakistan vlog">
+            </div>
+            <div>
+                <button class="primary" id="generateBtn">✨ Generate Metadata</button>
+                <button class="secondary" id="resetBtn">🔄 Reset</button>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h4>✅ Optimized Outputs</h4>
+                <div class="output-box"><div class="flex-between"><strong>SEO Title</strong><button class="copy-btn" data-copy="seoTitle">📋 Copy</button></div><div id="seoTitle">—</div></div>
+                <div class="output-box"><div class="flex-between"><strong>Meta Description</strong><button class="copy-btn" data-copy="metaDesc">📋 Copy</button></div><div id="metaDesc">—</div></div>
+                <div class="output-box"><div class="flex-between"><strong>Tags</strong><button class="copy-btn" data-copy="tags">📋 Copy</button></div><div id="tags">—</div></div>
+                <div class="output-box"><div class="flex-between"><strong>Hashtags</strong><button class="copy-btn" data-copy="hashtags">📋 Copy</button></div><div id="hashtags">—</div></div>
+            </div>
+            <div class="card">
+                <h4>📈 SEO Score</h4>
+                <div class="score-bar"><div class="score-fill" id="scoreFill"></div></div>
+                <p><span id="scoreValue">0</span>/100 - <span id="scoreMsg">Pending</span></p>
+                <div id="improvePanel" style="background:#F5E6D3; padding: 10px; border-radius: 1rem; margin-top: 10px;">
+                    <strong>💡 Improve SEO</strong><br>
+                    <span id="suggestions">Click generate</span>
+                </div>
+                <h4 style="margin-top: 1rem;">🎬 Live Preview</h4>
+                <div style="background:#F7EDDF; padding: 10px; border-radius: 1rem;">
+                    <div><strong id="previewTitle">Desi Street Food Tour</strong></div>
+                    <div style="font-size:12px;">SEO Sathi • 1K views</div>
+                    <div id="previewDesc">In this video we are exploring famous street food of Lahore...</div>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <h4>🔥 Viral Title Suggestions (click to apply)</h4>
+            <div id="viralSuggestions"></div>
+        </div>
     </div>
-    <!-- 3: PCOS Challenge -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1579154204601-0158f351e67f?w=600&h=400&fit=crop" alt="Women health awareness">
-      <div class="card-content">
-        <div class="company-name">PCOS Challenge</div>
-        <div class="city">🌎 Worldwide Support</div>
-        <div class="desc">PCOS affects 1 in 10 women but is often ignored or misdiagnosed. This global nonprofit provides evidence-based resources, connects patients with specialists, and fights for better research funding. Symptoms include irregular periods, weight gain, infertility, and excess hair growth.</div>
-        <div class="symptom-box">⚠️ Early detection: Insulin resistance, acne, hair thinning, ovarian cysts. Get tested — lifestyle changes work!</div>
-      </div>
+
+    <!-- Page 3: Analytics -->
+    <div id="analyticsPage" class="page">
+        <div class="card">
+            <h3>📊 Keyword Density & Stats</h3>
+            <div id="analyticsData">Click "Refresh Analytics" below after generating.</div>
+            <button class="primary" id="refreshAnalyticsBtn">🔄 Refresh Analytics</button>
+        </div>
     </div>
-    <!-- 4: Global Autoimmune Institute -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=600&h=400&fit=crop" alt="Autoimmune patient consultation">
-      <div class="card-content">
-        <div class="company-name">Global Autoimmune Institute</div>
-        <div class="city">🌎 International</div>
-        <div class="desc">Over 100 autoimmune diseases (Lupus, Rheumatoid Arthritis, Multiple Sclerosis, Hashimoto's, Sjögren's) take 5+ years to diagnose on average. GAI funds research, patient navigation, and physician education to end the diagnostic odyssey.</div>
-        <div class="symptom-box">⚠️ Warning signs: Unexplained joint pain, fatigue, rashes, low-grade fever, "flares." Don't let doctors dismiss you.</div>
-      </div>
+
+    <!-- Page 4: Pro Tips -->
+    <div id="tipsPage" class="page">
+        <div class="card">
+            <h3>💡 Pro SEO Tips (English)</h3>
+            <ul style="margin-left: 1.5rem;">
+                <li>🎯 Keep title under 60 characters.</li>
+                <li>📝 First 150 characters of description must include your main keyword.</li>
+                <li>#️⃣ Use 3-5 hashtags max.</li>
+                <li>🖼️ Create a colorful, high-contrast thumbnail.</li>
+                <li>⏱️ Ideal video length: 6-10 minutes.</li>
+            </ul>
+        </div>
     </div>
-    <!-- 5: Lyme Disease Association -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1505751172876-fa1922c6e528?w=600&h=400&fit=crop" alt="Tick and nature">
-      <div class="card-content">
-        <div class="company-name">Lyme Disease Association</div>
-        <div class="city">🌎 Global Focus</div>
-        <div class="desc">Lyme disease is called "The Great Imitator" — often mistaken for fibromyalgia, chronic fatigue, or mental illness. Millions suffer from chronic Lyme with no diagnosis. LDA provides physician referrals, research funding, and patient advocacy worldwide.</div>
-        <div class="symptom-box">⚠️ Look for: Bullseye rash (not always present!), migrating joint pain, neurological symptoms, heart palpitations, memory loss.</div>
-      </div>
-    </div>
-    <!-- 6: Long COVID Alliance -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=600&h=400&fit=crop" alt="Person with long COVID symptoms">
-      <div class="card-content">
-        <div class="company-name">Long COVID Alliance</div>
-        <div class="city">🌎 30+ Countries</div>
-        <div class="desc">Over 65 million people suffer from Long COVID — fatigue, brain fog, dysautonomia, and more — yet many are told "it's anxiety." The Alliance connects patients with researchers, pushes for treatment trials, and raises public awareness.</div>
-        <div class="symptom-box">⚠️ Common symptoms: Debilitating fatigue, POTS (rapid heart rate), shortness of breath, cognitive dysfunction, post-exertional malaise.</div>
-      </div>
-    </div>
-    <!-- 7: National Fibromyalgia Association -->
-    <div class="company-card">
-      <img class="card-img" src="https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&h=400&fit=crop" alt="Chronic pain patient">
-      <div class="card-content">
-        <div class="company-name">National Fibromyalgia Association</div>
-        <div class="city">🌎 Global Reach</div>
-        <div class="desc">Fibromyalgia affects 10 million+ in the US alone, yet many doctors still dismiss it as "fake." Widespread pain, tender points, fatigue, and cognitive issues are real. NFA provides accredited education, support groups, and advocacy for pain patients.</div>
-        <div class="symptom-box">⚠️ Pain points: Whole-body muscle pain, sleep disorders, migraines, IBS, temperature sensitivity. You are not imagining it.</div>
-      </div>
-    </div>
-  </div>
-  
-  <h2>🔬 More Ignored Conditions You Need to Know</h2>
-  <div style="display:flex; flex-wrap:wrap; gap:0.8rem; margin:1.5rem 0;">
-    <span class="disease-tag">🧠 Borderline Personality Disorder</span>
-    <span class="disease-tag">🦷 TMJ Disorders</span>
-    <span class="disease-tag">🌿 Mast Cell Activation Syndrome (MCAS)</span>
-    <span class="disease-tag">💔 Endometriosis</span>
-    <span class="disease-tag">🧬 Ehlers-Danlos Syndrome</span>
-    <span class="disease-tag">🫀 POTS (Postural Orthostatic Tachycardia)</span>
-    <span class="disease-tag">🧪 Heavy Metal Toxicity</span>
-    <span class="disease-tag">🍞 Celiac Disease (silent form)</span>
-    <span class="disease-tag">🌙 Narcolepsy</span>
-    <span class="disease-tag">🧠 Adult ADHD (undiagnosed)</span>
-  </div>
-  
-  <div class="alert-banner" style="background:#E8F0FE; border-left-color:#2C7DA0;">
-    <strong>💡 Why are these diseases ignored?</strong><br>
-    • Symptoms are invisible or intermittent • Mostly affects women (gender bias in medicine) • No simple lab test • Often overlaps with mental health • Patients look "fine" on the outside. <strong>Your pain is valid. Keep advocating.</strong>
-  </div>
-  
-  <h2>📋 Self-Assessment: Are You Ignoring Warning Signs?</h2>
-  <div style="background:#FFF7F0; border-radius:1.5rem; padding:1.5rem; margin:1rem 0 2rem;">
-    <p>✅ <strong>Check any that apply to you (for the past 3+ months):</strong></p>
-    <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:0.8rem; margin-top:1rem;">
-      <div>☐ Unexplained fatigue that rest doesn't fix</div>
-      <div>☐ Widespread muscle/joint pain</div>
-      <div>☐ Brain fog / memory issues</div>
-      <div>☐ Dizziness upon standing</div>
-      <div>☐ Digestive problems without clear cause</div>
-      <div>☐ Skin rashes that come and go</div>
-      <div>☐ Menstrual irregularities or pelvic pain</div>
-      <div>☐ Tingling/numbness in hands or feet</div>
-      <div>☐ Feeling dismissed by doctors</div>
-      <div>☐ Symptoms get worse after exercise</div>
-    </div>
-    <p style="margin-top:1.2rem; font-style:italic;">🔹 If you checked 3 or more, talk to a functional medicine doctor or a specialist. Keep a symptom diary. You deserve answers.</p>
-  </div>
-  
-  <div class="faq-section">
-    <h2>📌 Frequently Asked Questions: Ignored Diseases</h2>
-    <div class="faq-item"><div class="faq-question">1. Why do doctors dismiss these conditions?</div><div>Lack of training in med school, no definitive biomarkers, and historical bias — many "invisible illnesses" were once labeled as hysteria. But science is catching up.</div></div>
-    <div class="faq-item"><div class="faq-question">2. How can I advocate for myself?</div><div>Bring symptom logs, request second opinions, ask for specialist referrals (rheumatology, neurology, infectious disease), and bring an advocate to appointments.</div></div>
-    <div class="faq-item"><div class="faq-question">3. Are there treatments available?</div><div>Yes — from low-dose naltrexone (LDN) for autoimmune/CFS to CBT/pacing for ME/CFS, hormonal therapy for PCOS, and physical therapy for POTS. Off-label treatments exist.</div></div>
-    <div class="faq-item"><div class="faq-question">4. Which specialists understand these conditions?</div><div>Functional medicine doctors, integrative physicians, rheumatologists (for autoimmune), neurologists (for dysautonomia/CFS), and reproductive endocrinologists (for PCOS).</div></div>
-    <div class="faq-item"><div class="faq-question">5. Can lifestyle changes help?</div><div>Absolutely. Anti-inflammatory diets, pacing, stress reduction, gentle movement, and sleep hygiene make a major difference for most invisible illnesses.</div></div>
-    <div class="faq-item"><div class="faq-question">6. Is there hope for recovery?</div><div>Yes — many achieve remission or significant improvement. Research is accelerating post-COVID, and awareness is growing. Never lose hope.</div></div>
-    <div class="faq-item"><div class="faq-question">7. How can I support someone with an ignored disease?</div><div>Believe them. Offer practical help (meals, rides to appointments). Don't say "but you look fine." Learn about their condition. Be patient.</div></div>
-    <div class="faq-item"><div class="faq-question">8. Where can I find community support?</div><div>Online: Reddit (r/cfs, r/Fibromyalgia, r/PCOS), Health Rising, Phoenix Rising, and condition-specific nonprofits listed above.</div></div>
-    <div class="faq-item"><div class="faq-question">9. Are these diseases recognized by WHO/CDC?</div><div>Most are officially recognized but underfunded. ME/CFS, Fibromyalgia, Long COVID, PCOS have ICD codes. Recognition doesn't equal research funding — yet.</div></div>
-    <div class="faq-item"><div class="faq-question">10. What is the #1 thing people should know?</div><div>You are not alone. Millions suffer silently. Your symptoms are real. Keep searching for answers. The medical system is slowly changing.</div></div>
-  </div>
-  
-  <div style="background:#2C3E2F; color:#F5E6D3; border-radius:2rem; padding:2rem; margin:2rem 0; text-align:center;">
-    <span style="font-size:3rem;">🫂</span>
-    <h3 style="color:#FFB347; margin:0.5rem 0;">Break the silence. Share this page.</h3>
-    <p>Someone in your life may be suffering from an invisible illness without knowing what's wrong. Awareness is the first medicine. Share this page, and be an advocate for the ignored.</p>
-    <div style="margin-top:1.5rem;">
-      <span style="background:#C0392B; padding:0.5rem 1rem; border-radius:50px; display:inline-block;">#InvisibleIllness</span>
-      <span style="background:#C0392B; padding:0.5rem 1rem; border-radius:50px; display:inline-block; margin-left:0.5rem;">#NotJustInYourHead</span>
-      <span style="background:#C0392B; padding:0.5rem 1rem; border-radius:50px; display:inline-block; margin-left:0.5rem;">#RoobeesCares</span>
-    </div>
-  </div>
-  
-  <div class="footer">
-    <a href="#" class="btn-top">⬆ Back to Top</a>
-    <p style="margin-top:1rem;">© 2026 Roobees.com | Global Health Awareness Initiative | Silent No More</p>
-    <p style="font-size:0.8rem; margin-top:0.5rem;">Disclaimer: This information is for awareness purposes. Always consult a qualified healthcare provider.</p>
-  </div>
+    <footer>Made with <i class="fas fa-heart"></i> for creators | UmeRubab</footer>
 </div>
+
+<script>
+    // DOM elements
+    const titleInput = document.getElementById('title');
+    const descInput = document.getElementById('desc');
+    const keywordsInput = document.getElementById('keywords');
+    const generateBtn = document.getElementById('generateBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const seoTitleSpan = document.getElementById('seoTitle');
+    const metaDescSpan = document.getElementById('metaDesc');
+    const tagsSpan = document.getElementById('tags');
+    const hashtagsSpan = document.getElementById('hashtags');
+    const scoreFill = document.getElementById('scoreFill');
+    const scoreValueSpan = document.getElementById('scoreValue');
+    const scoreMsgSpan = document.getElementById('scoreMsg');
+    const suggestionsSpan = document.getElementById('suggestions');
+    const previewTitleSpan = document.getElementById('previewTitle');
+    const previewDescSpan = document.getElementById('previewDesc');
+    const viralDiv = document.getElementById('viralSuggestions');
+    const titleWarningSpan = document.getElementById('titleWarning');
+    const descWarningSpan = document.getElementById('descWarning');
+    const analyticsDataDiv = document.getElementById('analyticsData');
+
+    // Helper
+    function getUniqueKeywords(raw) {
+        let arr = raw.split(',').map(k => k.trim().toLowerCase()).filter(k => k !== '');
+        return [...new Set(arr)];
+    }
+
+    function generateMetadata() {
+        let title = titleInput.value.trim();
+        let desc = descInput.value.trim();
+        let rawKeywords = keywordsInput.value.trim();
+        let keywordsArr = getUniqueKeywords(rawKeywords);
+        if (keywordsArr.length === 0) keywordsArr = ['video', 'seo'];
+
+        // SEO Title
+        let seoTitle = title;
+        if (seoTitle === "") seoTitle = keywordsArr[0].charAt(0).toUpperCase() + keywordsArr[0].slice(1);
+        if (seoTitle.length > 60) seoTitle = seoTitle.substring(0, 57) + '...';
+        if (seoTitle.length < 25 && keywordsArr[0]) seoTitle = seoTitle + " | " + keywordsArr[0].toUpperCase();
+        if (!seoTitle.toLowerCase().includes(keywordsArr[0])) seoTitle = seoTitle + " – " + keywordsArr[0];
+        seoTitleSpan.innerText = seoTitle;
+
+        // Meta Description
+        let metaDesc = desc;
+        if (metaDesc.length < 80) metaDesc = `Learn about ${keywordsArr[0]}. ${desc} Watch now!`;
+        if (metaDesc.length > 160) metaDesc = metaDesc.substring(0, 157) + '...';
+        metaDescSpan.innerText = metaDesc;
+
+        // Tags
+        let tags = keywordsArr.slice(0, 8).join(', ');
+        tagsSpan.innerText = tags || "desi, video";
+
+        // Hashtags
+        let hashtags = keywordsArr.map(k => '#' + k.replace(/\s/g, '')).join(' ');
+        hashtagsSpan.innerText = hashtags || "#SEO";
+
+        // SEO Score
+        let score = 0;
+        if (seoTitle.length >= 25 && seoTitle.length <= 60) score += 30;
+        if (keywordsArr.some(k => seoTitle.toLowerCase().includes(k))) score += 20;
+        if (metaDesc.length >= 100) score += 25;
+        else if (metaDesc.length >= 60) score += 12;
+        if (keywordsArr.length >= 3 && keywordsArr.length <= 8) score += 25;
+        else if (keywordsArr.length > 0) score += 10;
+        score = Math.min(100, score);
+        scoreFill.style.width = score + '%';
+        scoreValueSpan.innerText = score;
+        if (score >= 80) scoreMsgSpan.innerText = "Excellent!";
+        else if (score >= 60) scoreMsgSpan.innerText = "Good, improve more";
+        else scoreMsgSpan.innerText = "Needs work";
+
+        // Suggestions
+        let tips = [];
+        if (seoTitle.length > 60) tips.push("✂️ Shorten title to under 60 characters.");
+        if (seoTitle.length < 25) tips.push("📈 Include keyword early in title.");
+        if (desc.length < 100) tips.push("📝 Write longer description (100+ chars).");
+        if (keywordsArr.length < 3) tips.push("🏷️ Add at least 3 keywords.");
+        if (!metaDesc.toLowerCase().includes(keywordsArr[0])) tips.push("🔑 Include main keyword in description.");
+        if (tips.length === 0) tips.push("✨ Awesome! SEO is top class.");
+        suggestionsSpan.innerHTML = tips.join('<br>');
+
+        // Live Preview
+        previewTitleSpan.innerText = seoTitle.length > 68 ? seoTitle.slice(0,65)+'...' : seoTitle;
+        previewDescSpan.innerText = metaDesc.length > 70 ? metaDesc.slice(0,67)+'...' : metaDesc;
+
+        // Warnings
+        if (title.length > 60) titleWarningSpan.innerHTML = '⚠️ Title > 60 characters!';
+        else titleWarningSpan.innerHTML = '✅ Title length OK';
+        if (desc.length < 100) descWarningSpan.innerHTML = '⚠️ Description too short (min 100 chars)';
+        else descWarningSpan.innerHTML = '✅ Description length good';
+
+        // Viral Suggestions
+        generateViralSuggestions(keywordsArr, title);
+        updateAnalytics(title, desc, keywordsArr);
+    }
+
+    function generateViralSuggestions(keywordsArr, currentTitle) {
+        let kw1 = keywordsArr[0] || "video";
+        let suggestions = [
+            `🔥 ${kw1.toUpperCase()} Secret: ${currentTitle.slice(0,30)}`,
+            `📈 ${kw1.toUpperCase()} Hacks That Work (Pro Style)`,
+            `⚡ Viral ${kw1.toUpperCase()} Tips You Need`
+        ];
+        viralDiv.innerHTML = '';
+        suggestions.forEach(sug => {
+            let chip = document.createElement('span');
+            chip.className = 'viral-chip';
+            chip.innerHTML = `<i class="fas fa-fire"></i> ${sug}`;
+            chip.onclick = () => {
+                titleInput.value = sug;
+                generateMetadata();
+                showToast("Viral title applied!");
+            };
+            viralDiv.appendChild(chip);
+        });
+    }
+
+    function updateAnalytics(title, desc, keywordsArr) {
+        let text = title + " " + desc;
+        let wordCount = text.split(/\s+/).length;
+        let density = "";
+        keywordsArr.forEach(kw => {
+            let regex = new RegExp(kw, 'gi');
+            let count = (text.match(regex) || []).length;
+            density += `${kw}: ${count} times<br>`;
+        });
+        analyticsDataDiv.innerHTML = `<strong>Keyword Frequency:</strong><br>${density}<br><strong>Total words:</strong> ${wordCount} (recommended 150-250)`;
+    }
+
+    function showToast(msg) {
+        let toast = document.createElement('div');
+        toast.className = 'toast';
+        toast.innerHTML = `✅ ${msg}`;
+        document.body.appendChild(toast);
+        setTimeout(() => toast.remove(), 2000);
+    }
+
+    function resetAll() {
+        titleInput.value = '';
+        descInput.value = '';
+        keywordsInput.value = '';
+        seoTitleSpan.innerText = '—';
+        metaDescSpan.innerText = '—';
+        tagsSpan.innerText = '—';
+        hashtagsSpan.innerText = '—';
+        scoreFill.style.width = '0%';
+        scoreValueSpan.innerText = '0';
+        scoreMsgSpan.innerText = 'Ready';
+        suggestionsSpan.innerHTML = 'Click generate';
+        previewTitleSpan.innerText = 'Preview';
+        previewDescSpan.innerText = '...';
+        titleWarningSpan.innerHTML = '';
+        descWarningSpan.innerHTML = '';
+        viralDiv.innerHTML = '<span>Add keywords to see viral titles</span>';
+        analyticsDataDiv.innerHTML = 'No data yet. Generate first.';
+        showToast('Reset done');
+    }
+
+    // Copy buttons
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            let targetId = this.getAttribute('data-copy');
+            let elem = document.getElementById(targetId);
+            if (elem && elem.innerText && elem.innerText !== '—') {
+                navigator.clipboard.writeText(elem.innerText);
+                showToast('Copied!');
+            } else {
+                showToast('Generate first!');
+            }
+        });
+    });
+
+    // Page switching
+    function switchPage(pageName) {
+        document.querySelectorAll('.page').forEach(page => page.classList.remove('active-page'));
+        document.getElementById(pageName + 'Page').classList.add('active-page');
+        document.querySelectorAll('.nav-links button').forEach(btn => btn.classList.remove('active'));
+        document.querySelector(`.nav-links button[data-page="${pageName}"]`).classList.add('active');
+        if (pageName === 'generator') generateMetadata();
+        if (pageName === 'analytics') {
+            let title = titleInput.value;
+            let desc = descInput.value;
+            let kw = getUniqueKeywords(keywordsInput.value);
+            updateAnalytics(title, desc, kw);
+        }
+    }
+
+    // Event listeners
+    generateBtn.addEventListener('click', generateMetadata);
+    resetBtn.addEventListener('click', resetAll);
+    document.getElementById('refreshAnalyticsBtn').addEventListener('click', () => {
+        let title = titleInput.value;
+        let desc = descInput.value;
+        let kw = getUniqueKeywords(keywordsInput.value);
+        updateAnalytics(title, desc, kw);
+        showToast('Analytics refreshed');
+    });
+    document.querySelectorAll('.nav-links button').forEach(btn => {
+        btn.addEventListener('click', () => switchPage(btn.getAttribute('data-page')));
+    });
+
+    // Initial load
+    switchPage('generator');
+    generateMetadata();
+</script>
 </body>
 </html>
